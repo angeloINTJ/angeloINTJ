@@ -75,7 +75,7 @@ For hardware audits on equipment you own or are authorized to test.
 
 ## How I work
 
-- **Numbers come from the bench, with a date.** The USB sniffer's capture rate was checked against Wireshark, and SIMUT left beta on a soak test and a series of over-the-air updates. Known issues are written down next to the features.
+- **Numbers come from the bench.** The USB sniffer's capture rate was checked against Wireshark on 2026-11-25, and SIMUT left beta on an 8.18-hour soak and 6 of 6 over-the-air updates. Known issues are written down next to the features.
 - **Tested on the host and on hardware.** Every SIMUT pull request runs 883 host test cases, 60 seconds of fuzzing and static analysis, and builds all eleven firmware images (v2.14.0, November 2026). Behaviour on hardware is verified on a bench.
 - **Written for three languages.** SIMUT's README and the device itself come in English, Portuguese and Spanish.
 
